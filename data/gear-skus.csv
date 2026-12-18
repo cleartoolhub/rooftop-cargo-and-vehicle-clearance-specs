@@ -1,0 +1,109 @@
+id,category,brand,model,weight_lb,length_in,width_in,height_above_bar_in,required_front_clearance_in,volume_liters
+thule-motion-3-xl,roof_box,Thule,Motion 3 XL,51,84.7,35,15.8,52.125,500
+thule-motion-3-xl-low,roof_box,Thule,Motion 3 XL Low,52.9,84.8,35,12.9,52.125,400
+thule-motion-3-l,roof_box,Thule,Motion 3 L,43.6,76.5,34.2,15.4,51.3125,450
+thule-motion-3-m,roof_box,Thule,Motion 3 M,37.5,68.9,33.1,16.1,45.15,390
+thule-motion-3-sport,roof_box,Thule,Motion 3 Sport,33,74,25.5,15.3,49,300
+thule-motion-3-xxl,roof_box,Thule,Motion 3 XXL,57.2,91.3,36.2,16.9,54.75,600
+thule-motion-3-xxl-low,roof_box,Thule,Motion 3 XXL Low,55.9,91.3,36.2,14,54.75,450
+thule-force-xt-s,roof_box,Thule,Force XT S,31.5,55,30.7,14.9,38.2,300
+thule-force-xt-m,roof_box,Thule,Force XT M,36.2,63,33,15.9,45.4,400
+thule-force-xt-l,roof_box,Thule,Force XT L,41.2,74.75,33,16.8,47.5,450
+thule-force-xt-xl,roof_box,Thule,Force XT XL,47,82.75,33.75,16.1,51.1,500
+thule-force-xt-xxl,roof_box,Thule,Force XT XXL,52,90.5,35.5,16.8,55,610
+thule-force-xt-alpine,roof_box,Thule,Force XT Alpine,42.8,88.5,24.75,14.2,55.1,420
+thule-force-xt-sport,roof_box,Thule,Force XT Sport,32,74.75,24.75,15.6,48.3,300
+thule-vector-m,roof_box,Thule,Vector M,64,83.5,34.5,12,55.5,360
+thule-vector-l,roof_box,Thule,Vector L,66,91.1,34.8,13,54.5,430
+thule-vector-alpine,roof_box,Thule,Vector Alpine,65.9,91,35,11.5,54,380
+thule-pulse-m,roof_box,Thule,Pulse M,34,67,34.75,15.5,42.6,396
+thule-pulse-l,roof_box,Thule,Pulse L,36,76,33,15.5,46.4,453
+thule-pulse-alpine,roof_box,Thule,Pulse Alpine,30,88.5,25.5,11.6,55.2,311
+yakima-skybox-nx-skinny,roof_box,Yakima,SkyBox NX Skinny,43,84,26.5,14.8,50,340
+yakima-skybox-nx-16,roof_box,Yakima,SkyBox NX 16 (LG),47,75.5,35,14.8,47,453
+yakima-skybox-nx-18,roof_box,Yakima,SkyBox NX 18 (XL),53,84,36,15.3,50,510
+yakima-skybox-nx-xxl,roof_box,Yakima,SkyBox NX XXL,60.5,90.5,36,17.8,55,623
+yakima-skybox-12-carbonite,roof_box,Yakima,SkyBox 12 Carbonite,41,92,24,14.8,57,340
+yakima-skybox-16-carbonite,roof_box,Yakima,SkyBox 16 Carbonite,47,81,36,13.9,47,453
+yakima-skybox-lo-carbonite,roof_box,Yakima,SkyBox Lo Carbonite,52,92,36,10.5,57,425
+yakima-grandtour-16,roof_box,Yakima,GrandTour 16,51.5,79,35,16.8,48,453
+yakima-grandtour-18,roof_box,Yakima,GrandTour 18,60.5,91,37,15.8,50.75,510
+yakima-grandtour-lo,roof_box,Yakima,GrandTour Lo,62.5,91,37,9.2,50.75,425
+yakima-cbx-16,roof_box,Yakima,CBX 16 (LG),57,83,38,13.9,45,453
+yakima-cbx-xxl,roof_box,Yakima,CBX XXL,65,91,38,15.8,52.25,595
+inno-wedge-660,roof_box,Inno,Wedge 660 (BRM660),42,80,33,9.6,49,300
+inno-wedge-plus-864,roof_box,Inno,Wedge Plus 864 (BRM864/865),44,80.7,33.1,13.75,49.5,369
+inno-phantom-2020,roof_box,Inno,Phantom 2020 (BRM2020),43,78.7,33.4,12.8,48,400
+inno-shadow-16,roof_box,Inno,Shadow 16 (BRQ124),41.9,78.7,31.9,11.8,48,360
+sportrack-vista-xl,roof_box,SportRack,Vista XL (SR7018),39,63,38,18.2,41.5,510
+sportrack-horizon-alpine,roof_box,SportRack,Horizon Alpine (SR7011),33,88.75,21,14.9,54,311
+yakima-jaylow,roof_carrier,Yakima,JayLow (Post-2026 Spec),11,,,,,
+yakima-bowdown,roof_carrier,Yakima,BowDown,11.5,,,,,
+yakima-bigcatch,roof_carrier,Yakima,BigCatch Fishing Kayak Saddles,12,,,,,
+yakima-sweetroll,roof_carrier,Yakima,SweetRoll,10.5,,,,,
+yakima-supdawg,roof_carrier,Yakima,SupDawg,11.5,,,,,
+thule-hull-a-port-xt,roof_carrier,Thule,Hull-a-Port XT,12.4,,,,,
+thule-hull-a-port-pro,roof_carrier,Thule,Hull-a-Port Pro,10.8,,,,,
+thule-hull-a-port-aero,roof_carrier,Thule,Hull-a-Port Aero,15.2,,,,,
+thule-dockgrip,roof_carrier,Thule,DockGrip,6.8,,,,,
+thule-compass,roof_carrier,Thule,Compass Watersport Carrier,13,,,,,
+malone-foldaway-5,roof_carrier,Malone,FoldAway-5,14.5,,,,,
+malone-seawing,roof_carrier,Malone,SeaWing,9,,,,,
+malone-autoloader-xv,roof_carrier,Malone,AutoLoader XV,10.2,,,,,
+thule-upride,roof_carrier,Thule,UpRide,17,64.2,,,,
+thule-proride-xt,roof_carrier,Thule,ProRide XT,9.3,57.1,,,,
+thule-topride,roof_carrier,Thule,TopRide Fork-Mount,7.7,55.1,,,,
+yakima-highroad,roof_carrier,Yakima,HighRoad,18,56,,,,
+yakima-highspeed,roof_carrier,Yakima,HighSpeed Fork-Mount,9.6,54,,,,
+yakima-frontloader,roof_carrier,Yakima,FrontLoader,13,56,,,,
+1up-roof-rack,roof_carrier,1UP USA,Roof Rack,15,54,,,,
+kuat-piston-sr,roof_carrier,Kuat,Piston SR Roof Bike Rack,21,56,,,,
+thule-snowpack-m,roof_carrier,Thule,SnowPack M (4-Pair Ski),10.6,,,,,
+thule-snowpack-l,roof_carrier,Thule,SnowPack L (6-Pair Ski),14.2,,,,,
+thule-snowpack-extender,roof_carrier,Thule,SnowPack Extender (Slide-Out),11.9,,,,,
+yakima-fatcat-evo-4,roof_carrier,Yakima,FatCat Evo 4,10,,,,,
+yakima-fatcat-evo-6,roof_carrier,Yakima,FatCat Evo 6,12.75,,,,,
+kuat-grip-6,roof_carrier,Kuat,Grip 6 Slide-Out Ski Rack,17.5,,,,,
+ikamper-skycamp-mini-3,roof_carrier,iKamper,Skycamp 3.0 Mini (Hardshell RTT),125,58.3,,,44,
+ikamper-skycamp-3,roof_carrier,iKamper,Skycamp 3.0 (4-Person Hardshell RTT),165,85.5,,,52,
+thule-tepui-foothill,roof_carrier,Thule,Tepui Foothill (Slim 24 in RTT),122,83,,,51,
+kuat-piston-pro-x,hitch_rack,Kuat,"Piston Pro X (2-Bike, 2 in)",64,,,,,
+kuat-nv-2-0,hitch_rack,Kuat,"NV 2.0 (2-Bike, 2 in)",52,,,,,
+kuat-nv-base-2-0,hitch_rack,Kuat,"NV Base 2.0 (2-Bike, 2 in)",52,,,,,
+kuat-sherpa-2-0-2in,hitch_rack,Kuat,"Sherpa 2.0 (2-Bike, 2 in)",32,,,,,
+kuat-sherpa-2-0-125in,hitch_rack,Kuat,"Sherpa 2.0 (2-Bike, 1.25 in)",32,,,,,
+kuat-transfer-v2-2,hitch_rack,Kuat,"Transfer v2 (2-Bike, 2 in)",37,,,,,
+kuat-transfer-v2-3,hitch_rack,Kuat,"Transfer v2 (3-Bike, 2 in)",51,,,,,
+1up-super-duty-single,hitch_rack,1UP USA,Super Duty Single (2 in),37,,,,,
+1up-super-duty-double,hitch_rack,1UP USA,Super Duty Double (2 in),54,,,,,
+1up-heavy-duty-double,hitch_rack,1UP USA,Heavy Duty Double (2 in),48,,,,,
+1up-equip-d-double,hitch_rack,1UP USA,Equip-D Double (2 in),49,,,,,
+1up-quik-rack-single,hitch_rack,1UP USA,Quik Rack Single (1.25 in),23,,,,,
+thule-epos-2,hitch_rack,Thule,"Epos 2 (2-Bike, 2 in)",38.1,,,,,
+thule-epos-3,hitch_rack,Thule,"Epos 3 (3-Bike, 2 in)",49.6,,,,,
+thule-t2-pro-xtr-2,hitch_rack,Thule,"T2 Pro XTR (2-Bike, 2 in)",52,,,,,
+thule-easyfold-xt-2,hitch_rack,Thule,EasyFold XT 2 (2-Bike w/ Ramp),45,,,,,
+thule-outpace-2,hitch_rack,Thule,OutPace 2 (Lightweight 2-Bike),33,,,,,
+thule-verse-2,hitch_rack,Thule,"Verse 2 (2-Bike, 2 in)",56,,,,,
+yakima-stagetwo-2,hitch_rack,Yakima,"StageTwo (2-Bike, 2 in)",63,,,,,
+yakima-onramp-2,hitch_rack,Yakima,"OnRamp (2-Bike w/ Ramp, 2 in)",43,,,,,
+yakima-onramp-lx-2,hitch_rack,Yakima,"OnRamp LX (2-Bike w/ Ramp, 2 in)",53.5,,,,,
+yakima-holdup-evo-2,hitch_rack,Yakima,"HoldUp Evo (2-Bike, 2 in)",49,,,,,
+yakima-holdup-evo-125,hitch_rack,Yakima,"HoldUp Evo (2-Bike, 1.25 in)",48,,,,,
+saris-mhs-2-duo,hitch_rack,Saris,MHS 2-Bike Duo Package (2 in),57,,,,,
+saris-superclamp-hd-2,hitch_rack,Saris,"SuperClamp HD (2-Bike, 2 in)",45,,,,,
+saris-door-county,hitch_rack,Saris,Door County Electric Lift (2-Bike),65,,,,,
+hollywood-destination-e,hitch_rack,Hollywood Racks,Destination E (2-Bike w/ Ramp),47,,,,,
+rockymounts-guiderail-2,hitch_rack,RockyMounts,"GuideRail (2-Bike, 2 in)",49,,,,,
+kuat-pivot-v2,hitch_adapter,Kuat,Pivot v2 Swing-Away Extension (2 in),39,,,,,
+kuat-hi-lo-7,hitch_adapter,Kuat,Hi-Lo Extension (7 in Position),10,,,,,
+kuat-hi-lo-10,hitch_adapter,Kuat,Hi-Lo Extension (10 in Position),10,,,,,
+kuat-hi-lo-pro,hitch_adapter,Kuat,Hi-Lo Pro FlatLock Extension (7/10 in),13,,,,,
+1up-rakattach-2,hitch_adapter,1UP USA,RakAttach 2.0 Medium (Swing-Away),56,,,,,
+1up-rakattach-xl,hitch_adapter,1UP USA,RakAttach 2.0 Large / XL (Wide Swing),66,,,,,
+yakima-backswing,hitch_adapter,Yakima,BackSwing Extension (2 in),35.5,,,,,
+curt-45791-8in,hitch_adapter,CURT,45791 8 in Hitch Receiver Extender,9,,,,,
+curt-45795-14in,hitch_adapter,CURT,45795 14 in Hitch Receiver Extender,14,,,,,
+curt-45792-dual-riser,hitch_adapter,CURT,45792 Dual Receiver Extender & Riser (8 in / 5.8 in Rise),16,,,,,
+curt-45796-18in,hitch_adapter,CURT,45796 18 in Hitch Receiver Extender,21,,,,,
+curt-45785-125-to-2,hitch_adapter,CURT,45785 1.25 in to 2 in Step-Up Adapter,6.5,,,,,

@@ -1,0 +1,21 @@
+id,brand,name,system_type,total_length_in,usable_width_in,tower_stack_height_in,pair_weight_lb,max_dynamic_load_lb
+oem-folding-bars,OEM Factory,OEM Integrated Folding Crossbars (Outback / Modular Rail Style),oem_factory,43.5,39.5,2.4,11,176
+oem-flush-rail-bars,OEM Factory,OEM Flush-Rail Aero Crossbars (RAV4 / CR-V / Audi / Volvo Style),oem_factory,44.5,38.5,2.9,11.5,220
+oem-raised-rail-bars,OEM Factory,OEM Raised-Rail Crossbars (4Runner / Forester / Explorer Style),oem_factory,47,41,2.6,12,220
+oem-fixed-point-bars,OEM Factory,OEM Fixed-Point Crossbars (Tesla Model Y / Bronco / Rivian Style),oem_factory,48,42,3,12.5,250
+thule-wingbar-evo-108,Thule,Thule WingBar Evo 108 cm (43 in),aftermarket_bar,42.5,40.5,3.7,13,220
+thule-wingbar-evo-118,Thule,Thule WingBar Evo 118 cm (47 in),aftermarket_bar,46.5,44.5,3.7,13.5,220
+thule-wingbar-evo-127,Thule,Thule WingBar Evo 127 cm (50 in),aftermarket_bar,50,48,3.7,14,220
+thule-wingbar-evo-135,Thule,Thule WingBar Evo 135 cm (53 in),aftermarket_bar,53,51,3.7,14.6,220
+thule-wingbar-evo-150,Thule,Thule WingBar Evo 150 cm (60 in),aftermarket_bar,59.1,57.1,3.7,15.5,220
+thule-wingbar-edge,Thule,Thule WingBar Edge (Flush Integrated Low-Profile),aftermarket_bar,44.5,38.5,2.9,13.2,165
+thule-probar-evo-135,Thule,Thule ProBar Evo 135 cm (53 in Heavy-Duty Tri-Slot),aftermarket_bar,53,51,4,16.8,220
+yakima-jetstream-50,Yakima,Yakima JetStream 50 in (Small),aftermarket_bar,50,48,3.8,13.8,165
+yakima-jetstream-60,Yakima,Yakima JetStream 60 in (Medium),aftermarket_bar,60,58,3.8,14.9,165
+yakima-jetstream-70,Yakima,Yakima JetStream 70 in (Large),aftermarket_bar,70,68,3.8,16,165
+yakima-corebar-60,Yakima,Yakima CoreBar 60 in (Roll-Formed Steel Aero),aftermarket_bar,60,58,3.8,19,220
+yakima-hd-bar-55,Yakima,Yakima HD Bar 55 in (Heavy-Duty Overland),aftermarket_bar,55,53,4.3,17.5,220
+yakima-hd-bar-60,Yakima,Yakima HD Bar 60 in (Heavy-Duty Overland),aftermarket_bar,60,58,4.3,18.8,220
+thule-caprock-s,Thule,Thule Caprock S Roof Platform (59 x 52.4 in),platform_rack,52.4,50,4.1,48,330
+thule-caprock-l,Thule,Thule Caprock L Roof Platform (74.8 x 59 in),platform_rack,59,56.6,4.1,60,330
+yakima-locknload-k,Yakima,Yakima LockNLoad Platform K (60 x 54 in),platform_rack,54,51.6,4.5,59,330

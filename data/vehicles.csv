@@ -1,0 +1,73 @@
+id,make,model,generation_label,body_class,vehicle_height_in,roof_type,crossbar_spread_min_in,crossbar_spread_max_in,oem_dynamic_limit_lb
+subaru-outback-gen6-folding,Subaru,Outback,2020-2025 (BT Standard Folding Bars),wagon,66.1,raised_rails,27.5,32,150
+subaru-outback-gen6-wilderness,Subaru,Outback Wilderness,2022-2026 (BT Wilderness Fixed Rails),wagon,66.9,raised_rails,24,40,220
+subaru-crosstrek-gen3,Subaru,Crosstrek,2024-2026 (GU Standard),compact_suv,62.8,raised_rails,24,34,176
+subaru-crosstrek-gen3-wilderness,Subaru,Crosstrek Wilderness,2024-2026 (GU Wilderness),compact_suv,63.6,raised_rails,24,35,176
+subaru-forester-gen5-6,Subaru,Forester,2019-2026 (SK / SL Standard),compact_suv,68.1,raised_rails,24,36,176
+subaru-forester-wilderness,Subaru,Forester Wilderness,2022-2026 (SK / SL Wilderness),compact_suv,68.9,raised_rails,24,37,220
+subaru-ascent,Subaru,Ascent,2019-2026 (WM 3-Row),midsize_suv,71.6,raised_rails,26,42,176
+toyota-rav4-gen5-oem,Toyota,RAV4 (OEM Crossbars),2019-2025 (XA50 Factory Crossbars),compact_suv,67,flush_rails,29,29.5,100
+toyota-rav4-gen5-flush,Toyota,RAV4 (Flush / Raised Aftermarket),2019-2025 (XA50 Aftermarket Bars),compact_suv,67.2,flush_rails,26,33.5,165
+toyota-rav4-prime,Toyota,RAV4 Prime / Plug-in Hybrid,2021-2026 (XA50 PHEV),compact_suv,67,flush_rails,26,33.5,165
+toyota-4runner-5g,Toyota,4Runner (5th Gen),2010-2024 (N280),boxy_4x4,71.5,raised_rails,24,44,120
+toyota-4runner-6g,Toyota,4Runner (6th Gen),2025-2026 (N300),boxy_4x4,72.6,raised_rails,26,44,165
+toyota-highlander,Toyota,Highlander,2020-2026 (XU70),midsize_suv,68.1,flush_rails,27,38,165
+toyota-grand-highlander,Toyota,Grand Highlander,2024-2026 (AS10),midsize_suv,72.1,flush_rails,28,42,165
+toyota-tacoma-4g,Toyota,Tacoma Double Cab,2024-2026 (N400 4th Gen),pickup,74.6,fixed_points,26,34,165
+toyota-land-cruiser-250,Toyota,Land Cruiser 250,2024-2026 (J250 Prado),boxy_4x4,73.2,flush_rails,28,44,165
+toyota-sequoia,Toyota,Sequoia,2023-2026 (XK80 3rd Gen),midsize_suv,74.5,flush_rails,28,46,165
+lexus-gx-550,Lexus,GX 550,2024-2026 (J250 Overtrail / Premium),boxy_4x4,75.6,flush_rails,28,45,165
+lexus-rx-gen5,Lexus,RX,2023-2026 (AL30 5th Gen),midsize_suv,67.3,flush_rails,26,35,165
+honda-crv-gen6-gas,Honda,CR-V (Gas),2023-2026 (Gen 6 1.5T Gas),compact_suv,66.5,flush_rails,26,34,165
+honda-crv-gen6-hybrid,Honda,CR-V Hybrid,2023-2026 (Gen 6 Hybrid — 100 lb Hitch Trap),compact_suv,66.5,flush_rails,26,34,165
+honda-crv-gen5,Honda,CR-V (5th Gen),2017-2022 (Gen 5 RW),compact_suv,66.1,flush_rails,25,32,165
+honda-passport,Honda,Passport,2019-2026 (YF8 / TrailSport),midsize_suv,72.2,flush_rails,27,39,165
+honda-pilot-gen4,Honda,Pilot,2023-2026 (Gen 4 YG1 / TrailSport),midsize_suv,71,flush_rails,28,43,165
+honda-ridgeline,Honda,Ridgeline,2017-2026 (YK3 Gen 2),pickup,70.8,fixed_points,25,33,165
+jeep-wrangler-jl-4dr-33,Jeep,Wrangler JL 4-Door (Stock 33 in Spare),2018-2026 (JL Unlimited Hardtop),boxy_4x4,73.6,rain_gutter,24,44,100
+jeep-wrangler-jl-4dr-35,Jeep,Wrangler JL 4-Door (35 in Xtreme Recon Spare),2021-2026 (JL 35 in / 392 Spare Tire),boxy_4x4,75.5,rain_gutter,24,44,100
+jeep-wrangler-jl-2dr,Jeep,Wrangler JL 2-Door,2018-2026 (JL 2-Dr Hardtop),boxy_4x4,73.6,rain_gutter,24,32,100
+jeep-gladiator-jt,Jeep,Gladiator,2020-2026 (JT Crew Cab),pickup,75,rain_gutter,24,34,150
+jeep-grand-cherokee-wl,Jeep,Grand Cherokee (WL / L),2021-2026 (WL 2-Row & 3-Row L),midsize_suv,70.8,flush_rails,26,40,150
+ford-bronco-6g-hardtop,Ford,Bronco 6G 4-Door (Hardtop Standard),2021-2026 (U725 4-Dr Hardtop 32/33 in Spare),boxy_4x4,73,fixed_points,28,50,110
+ford-bronco-6g-sasquatch,Ford,Bronco 6G Sasquatch (35 in Spare),2021-2026 (U725 Sasquatch Hardtop),boxy_4x4,75.3,fixed_points,28,50,110
+ford-bronco-sport,Ford,Bronco Sport,2021-2026 (CX430),compact_suv,70.2,raised_rails,24,34,150
+ford-maverick-2k,Ford,Maverick (Standard 2K Tow),"2022-2026 (P758 2,000 lb Tow)",pickup,68.7,bare_roof,24,31,150
+ford-maverick-4k,Ford,Maverick (4K Tow Package),"2022-2026 (P758 4,000 lb Tow)",pickup,68.7,bare_roof,24,31,150
+ford-explorer,Ford,Explorer,2020-2026 (U625 6th Gen),midsize_suv,70,flush_rails,28,42,165
+ford-f150-supercrew,Ford,F-150 SuperCrew,2021-2026 (P702 14th Gen),pickup,77.2,bare_roof,26,36,165
+tesla-model-y,Tesla,Model Y,2020-2025 (OEM Tow Package),ev_fastback,64,fixed_points,27.5,28.5,165
+tesla-model-y-juniper,Tesla,Model Y (Juniper Refresh),2025-2026 (Juniper),ev_fastback,63.9,fixed_points,27.5,28.5,165
+tesla-model-3,Tesla,Model 3 (Highland / Gen 1),2018-2026 (Model 3 / Highland),ev_fastback,56.7,fixed_points,26.5,27.5,150
+rivian-r1s,Rivian,R1S,2022-2026 (Gen 1 & Gen 2),boxy_4x4,73.7,fixed_points,31.5,48,250
+rivian-r1t,Rivian,R1T,2022-2026 (Gen 1 & Gen 2 Pickup),pickup,73.5,fixed_points,30,32,250
+hyundai-ioniq-5,Hyundai,Ioniq 5,2022-2026 (NE / XRT),ev_fastback,63,bare_roof,27.5,31.5,176
+hyundai-tucson,Hyundai,Tucson,2022-2026 (NX4),compact_suv,65.6,flush_rails,25,34,220
+hyundai-palisade,Hyundai,Palisade,2020-2026 (LX2),midsize_suv,68.9,flush_rails,28,42,220
+hyundai-santa-fe-2024,Hyundai,Santa Fe (2024+ MX5),2024-2026 (MX5 Boxy Gen 5),midsize_suv,69.7,raised_rails,26,41,220
+kia-telluride,Kia,Telluride,2020-2026 (ON / X-Pro),midsize_suv,68.9,flush_rails,28,42,165
+kia-ev9,Kia,EV9,2024-2026 (MV 3-Row EV),midsize_suv,70.1,raised_rails,28,43,220
+mazda-cx5,Mazda,CX-5,2017-2026 (KF),compact_suv,66.1,flush_rails,27,29,165
+mazda-cx50,Mazda,CX-50,2023-2026 (VA),wagon,63.9,flush_rails,26,36,165
+nissan-rogue,Nissan,Rogue / Rock Creek,2021-2026 (T33),compact_suv,66.5,flush_rails,25,34,165
+chevrolet-tahoe,Chevrolet,Tahoe,2021-2026 (T1XX Full-Size),midsize_suv,75.8,flush_rails,28,48,200
+vw-tiguan,Volkswagen,Tiguan (Mk2 / Mk3),2018-2026 (AD1 / CT1),compact_suv,65.5,raised_rails,25,36,165
+vw-atlas,Volkswagen,Atlas,2018-2026 (CA1 3-Row),midsize_suv,70.4,raised_rails,28,44,165
+vw-id4,Volkswagen,ID.4,2021-2026 (E21 MEB EV),ev_fastback,64.4,flush_rails,26,33,165
+vw-golf-alltrack,Volkswagen,Golf Alltrack / Variant,2017-2026 (Mk7 / Mk8 Estate),wagon,59.6,raised_rails,24,38,165
+volvo-xc60,Volvo,XC60,2018-2026 (SPA Gen 2),compact_suv,65.2,flush_rails,26,36,220
+volvo-xc90,Volvo,XC90,2016-2026 (SPA Gen 2),midsize_suv,69.9,flush_rails,28,42,220
+volvo-v60-cross-country,Volvo,V60 Cross Country,2019-2026 (SPA Estate),wagon,59,flush_rails,26,39,165
+audi-q5,Audi,Q5,2018-2026 (FY / GU),compact_suv,65.5,flush_rails,27.5,34,165
+audi-q7,Audi,Q7,2017-2026 (4M 3-Row),midsize_suv,68.5,flush_rails,28,42,220
+audi-a6-allroad,Audi,A6 Allroad,2020-2026 (C8 Avant),wagon,58.9,raised_rails,26,41,220
+bmw-x3,BMW,X3,2018-2026 (G01 / G45),compact_suv,65.4,flush_rails,26,36,220
+bmw-x5,BMW,X5,2019-2026 (G05),midsize_suv,69,flush_rails,28,41,220
+mercedes-glc,Mercedes-Benz,GLC SUV,2023-2026 (X254),compact_suv,64.6,flush_rails,26,35,165
+porsche-cayenne,Porsche,Cayenne (SUV),2019-2026 (E3 / 9YA),midsize_suv,66.8,flush_rails,27.5,39,220
+porsche-macan,Porsche,Macan,2019-2026 (95B / Electric),compact_suv,63.8,flush_rails,26,33.5,165
+land-rover-defender-110-at,Land Rover,Defender 110 (All-Terrain Tires),2020-2026 (L663 AT Tire Spec — 374 lb),boxy_4x4,77.4,flush_rails,28,50,374
+land-rover-defender-110-as,Land Rover,Defender 110 (All-Season Tires),2020-2026 (L663 AS Tire Spec — 220 lb),boxy_4x4,77.4,flush_rails,28,50,220
+skoda-octavia-estate,Skoda,Octavia Estate (Combi),2020-2026 (Mk4 NX),wagon,57.8,raised_rails,25,39,165
+skoda-kodiaq,Skoda,Kodiaq,2024-2026 (Mk2 PS7),midsize_suv,65.3,raised_rails,26,39,165
+dacia-duster,Dacia,Duster (Gen 3),2024-2026 (P1310 Modular Rails),compact_suv,65.2,raised_rails,26,31,176
