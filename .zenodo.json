@@ -1,0 +1,40 @@
+{
+  "title": "Rooftop Cargo Box, Crossbar System & Vehicle Hatch Clearance Specifications",
+  "upload_type": "dataset",
+  "description": "Rooftop rack geometry dataset: 72 vehicles, 20 crossbar systems, and 108 cargo boxes/gear SKUs with hatch & garage clearance specs (JSON + CSV).",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "ClearToolHub Maintainers",
+      "affiliation": "ClearToolHub"
+    }
+  ],
+  "keywords": [
+    "roof-rack",
+    "overlanding",
+    "automotive",
+    "clearance",
+    "open-data",
+    "dataset"
+  ],
+  "communities": [
+    {
+      "identifier": "cleartoolhub"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://rack.cleartoolhub.com",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://cleartoolhub.com",
+      "relation": "isPartOf",
+      "resource_type": "other"
+    }
+  ]
+}

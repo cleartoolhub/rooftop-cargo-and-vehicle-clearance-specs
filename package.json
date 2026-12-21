@@ -1,6 +1,6 @@
 {
   "name": "@cleartoolhub/rooftop-cargo-and-vehicle-clearance-specs",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "type": "module",
   "description": "Rooftop rack geometry dataset: 72 vehicles, 20 crossbar systems, and 108 cargo boxes/gear SKUs with hatch & garage clearance specs (JSON + CSV).",
